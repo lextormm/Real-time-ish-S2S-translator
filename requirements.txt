@@ -1,0 +1,7 @@
+numpy
+openai
+pyaudio
+pygame
+soundfile
+python-dotenv
+gradio>=3.40
